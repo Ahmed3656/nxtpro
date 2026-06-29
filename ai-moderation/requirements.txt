@@ -1,0 +1,25 @@
+# --- AI & Computer Vision ---
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.2.0       # YOLOv11
+transformers>=4.30.0     # X-CLIP
+opencv-python>=4.8.0
+numpy
+pandas
+
+# --- X-CLIP Dependencies ---
+ftfy                     # Fixes text encoding for CLIP models
+regex                    # Fast regex for tokenization
+
+# --- Dashboard (Local Debugging) ---
+streamlit
+
+# --- API & Messaging Queue (Production) ---
+fastapi                  # The Web Server framework
+uvicorn                  # The Server implementation
+python-multipart         # File upload support for FastAPI
+redis                    # For connecting to the Message Queue
+python-dotenv            # Loading .env variables
+
+# --- Utilities ---
+requests                 # For download_models.py

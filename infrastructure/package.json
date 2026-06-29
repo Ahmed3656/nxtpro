@@ -1,0 +1,14 @@
+{
+  "name": "nxtpro-infrastructure",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "staging:config": "docker compose --env-file .env.staging -f docker-compose.staging.yml config",
+    "staging:pull": "docker compose --env-file .env.staging -f docker-compose.staging.yml pull",
+    "staging:up": "docker compose --env-file .env.staging -f docker-compose.staging.yml up -d",
+    "staging:down": "docker compose --env-file .env.staging -f docker-compose.staging.yml down",
+    "staging:ps": "docker compose --env-file .env.staging -f docker-compose.staging.yml ps",
+    "staging:logs": "docker compose --env-file .env.staging -f docker-compose.staging.yml logs api --tail=100",
+    "staging:deploy": "bash scripts/deploy-staging.sh"
+  }
+}

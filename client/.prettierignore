@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# React Native
+android/
+ios/
+build/
+dist/
+
+# Production / logs
+*.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Env files
+.env
+.env*.local
+
+# Typescript
+*.tsbuildinfo

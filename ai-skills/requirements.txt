@@ -1,0 +1,46 @@
+# ==========================================
+# 1. Package Index (CUDA wheels)
+# ==========================================
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# ==========================================
+# 2. Core AI & Computer Vision
+# ==========================================
+# Keep NumPy < 2.0 for MediaPipe compatibility.
+numpy==1.26.4
+
+# CUDA-enabled Torch stack.
+torch==2.2.1+cu121
+torchvision==0.17.1+cu121
+torchaudio==2.2.1+cu121
+
+ultralytics>=8.3.0
+mediapipe==0.10.14
+
+# Use only opencv-python (avoid contrib/headless conflicts).
+opencv-python==4.9.0.80
+
+# Passing pipeline tracker.
+deep-sort-realtime==1.3.2
+lapx==0.5.5
+
+# ==========================================
+# 3. Data, Math, Visualization
+# ==========================================
+scipy==1.12.0
+pandas==2.2.1
+matplotlib==3.8.3
+
+# ==========================================
+# 4. Backend API
+# ==========================================
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# ==========================================
+# 5. App Utilities
+# ==========================================
+streamlit==1.32.0
+python-dotenv==1.0.1
+requests==2.31.0

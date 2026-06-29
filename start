@@ -1,0 +1,5 @@
+docker compose --env-file .env.ai -f docker-compose.ai.yml up -d --build
+
+docker compose --env-file .env.ai -f docker-compose.ai.yml exec api sh -lc 'npm run migration:run'
+
+docker compose --env-file .env.ai -f docker-compose.ai.yml exec api sh -lc 'ALLOW_DEV_SEED=true npm run seed:dev'

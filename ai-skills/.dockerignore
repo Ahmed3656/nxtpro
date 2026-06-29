@@ -1,0 +1,17 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ipynb_checkpoints
+backend/data/api_temp
+api_temp
+debugging
+notebooks
+models
+*.mp4
+*.mov
+*.avi
+*.jpg
+*.jpeg
+*.png

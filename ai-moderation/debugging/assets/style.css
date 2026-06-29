@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+html,
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background-color: #0a0a0a;
+}
+
+button[data-testid="stSidebarCollapsedControl"]>*,
+button[data-testid="stSidebarExpandedControl"]>* {
+    display: none !important;
+}
+
+button[data-testid="stSidebarCollapsedControl"],
+button[data-testid="stSidebarExpandedControl"] {
+    width: 3rem !important;
+    height: 3rem !important;
+    background: transparent !important;
+    border: none !important;
+    display: block !important;
+}
+
+button[data-testid="stSidebarCollapsedControl"]::after {
+    content: "\2192";
+    font-size: 2.5rem !important;
+    font-weight: 800;
+    color: #667eea;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1;
+    display: block;
+}
+
+button[data-testid="stSidebarExpandedControl"]::after {
+    content: "\2190";
+    font-size: 2.5rem !important;
+    font-weight: 800;
+    color: #667eea;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    line-height: 1;
+    display: block;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.main-title:hover {
+    transform: scale(1.02);
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 3rem;
+}
+
+.section-header {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-left: 5px solid #667eea;
+    padding-left: 15px;
+    background: linear-gradient(90deg, #1a1a1a, transparent);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 0 10px 10px 0;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.section-header:hover {
+    transform: translateX(10px);
+    border-left-color: #764ba2;
+    background: linear-gradient(90deg, #252525, transparent);
+}
+
+.upload-header {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #00d2ff;
+    padding-left: 15px;
+    background: linear-gradient(90deg, #1a1a1a, transparent);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 0 10px 10px 0;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.upload-header:hover {
+    transform: translateX(10px);
+    border-left-color: #3a7bd5;
+    background: linear-gradient(90deg, #252525, transparent);
+}
+
+[data-testid='stFileUploader'] {
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #151515, #1e1e1e);
+    border: 2px dashed #444;
+    transition: all 0.3s ease;
+}
+
+[data-testid='stFileUploader']:hover {
+    border-color: #667eea;
+    background: #1a1a2e;
+    transform: translateY(-2px);
+}
+
+[data-testid='stFileUploader'] section {
+    padding: 40px;
+}
+
+.stat-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+    margin: 30px 0;
+}
+
+.stat-box {
+    background: linear-gradient(145deg, #1e1e1e, #2d2d2d);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333;
+    flex: 1 1 180px;
+    min-width: 180px;
+    max-width: 300px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(145deg, #252525, #353535);
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #fff, #e0e0e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #aaa;
+    letter-spacing: 1px;
+}
+
+.stat-subtext {
+    font-size: 0.75rem;
+    color: #4cd137;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.box-purple {
+    border-bottom: 4px solid #8E2DE2;
+}
+
+.box-blue {
+    border-bottom: 4px solid #0072ff;
+}
+
+.box-green {
+    border-bottom: 4px solid #38ef7d;
+}
+
+.box-red {
+    border-bottom: 4px solid #ff4757;
+}
+
+.box-orange {
+    border-bottom: 4px solid #f5af19;
+}
+
+.verdict-container {
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    margin: 40px 0;
+    border-left: 6px solid #667eea;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.verdict-container:hover {
+    transform: scale(1.02);
+    border-left-width: 10px;
+}
+
+.verdict-title {
+    color: #888;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.verdict-text {
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+}
+
+div[data-testid="stButton"]>button {
+    background: linear-gradient(135deg, #4a5ec7 0%, #5a3b82 100%);
+    color: white;
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    width: 100%;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+div[data-testid="stButton"]>button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(74, 94, 199, 0.5);
+    background: linear-gradient(135deg, #5b6ed9 0%, #6b4c92 100%);
+}

@@ -1,0 +1,33 @@
+{
+  "printWidth": 120,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "plugins": ["@ianvs/prettier-plugin-sort-imports"],
+  "importOrder": [
+    "",
+    "^react$",
+    "^react",
+    "<BUILTIN_MODULES>",
+    "<THIRD_PARTY_MODULES>",
+    "",
+    "^expo(.*)$",
+    "^@expo(.*)$",
+    "",
+    "^@/components(.*)$",
+    "^@/hooks(.*)$",
+    "^@/contexts(.*)$",
+    "^@/constants(.*)$",
+    "^@/lib(.*)$",
+    "^@/utils(.*)$",
+    "",
+    "^(?!.*[.]css$)[./].*$",
+    ".css$",
+    "",
+    "<TYPES>",
+    "<TYPES>^[.]"
+  ]
+}
